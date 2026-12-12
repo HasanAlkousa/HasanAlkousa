@@ -7,13 +7,13 @@ I am looking for a summer internship in 2027 in software development or testing.
 
 ## Projects
 
+### [Team Formation Platform](https://github.com/HasanAlkousa/team-formation-platform)
+A web app for a real customer that ranks collaborators for start-up ideas and explains every match in words. I worked directly with the customer through three sprints, and owned the requirements, the 20 automated tests and the code review. The code was written with AI coding tools.  
+`React` `Node.js` `Express` `SQLite`
+
 ### [GymLog](https://github.com/HasanAlkousa/gymlog-dv1703)
 A web app for logging strength training, built in a team of two. Triggers keep personal records and session volume up to date, and stored functions and procedures do the statistics. Every query is hand-written SQL.  
 `Python` `Flask` `MariaDB` `SQL`
-
-### Team Formation Platform
-A web app for a real customer that ranks collaborators for start-up ideas and explains every match in words. I worked directly with the customer through three sprints, and owned the requirements, the 20 automated tests and the code review. The code was written with AI coding tools. It was made for the customer, so the code is private for now.  
-`React` `Node.js` `Express` `SQLite`
 
 ### [Network Programming in Python](https://github.com/HasanAlkousa/network-programming-python)
 A minimal web browser that sends HTTP requests over a plain TCP socket, and a sender and receiver that stream numbered messages over UDP and TCP and detect lost or out-of-order messages. Tested between two laptops and analysed in Wireshark.  
